@@ -39,6 +39,18 @@ python-calculator/
 ├── README.md
 └── .gitignore
 
+## 🎥 Working Demonstration
+
+Watch the calculator perform mathematical operations:
+
+[▶ Watch Calculator Demo]
+(calculator-demo.mp4)
+
+## 📸 Application Preview
+
+![Python Calculator]
+(calculator-preview.png)
+
 🎯 Project Purpose
 
 This project was developed to practise Python programming, GUI development, mathematical operations, expression parsing and exception handling.
